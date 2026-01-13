@@ -75,9 +75,7 @@ Collection of Python scripts for system maintenance and productivity
 ## 📫 How to Reach Me
 
 - 📧 Email: severinokenji@gmail.com
-- 💼 LinkedIn: [Add your LinkedIn]
-- 🐦 Twitter: [Add your Twitter if you have one]
-
+- 💼 Contact: 09095077800
 ## 💡 Interests
 
 Cybersecurity | Ethical Hacking | Network Security | Cloud Computing | Penetration Testing | Open Source
